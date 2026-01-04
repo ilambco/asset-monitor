@@ -1,0 +1,236 @@
+/* 深色主题 */
+
+body.dark-theme {
+  --text: #FFFFFF;
+  --text-secondary: #EBEBF5;
+  --glass-bg: rgba(28, 28, 30, 0.72);
+  --glass-border: rgba(255, 255, 255, 0.08);
+}
+
+body.dark-theme::before {
+  background: linear-gradient(135deg, rgba(0, 0, 0, 0.3) 0%, rgba(0, 0, 0, 0.2) 100%);
+}
+
+/* 导航栏 */
+body.dark-theme .navbar {
+  background: rgba(28, 28, 30, 0.8);
+  border-bottom: 0.5px solid rgba(255, 255, 255, 0.1);
+}
+
+body.dark-theme .navbar-brand {
+  color: var(--text) !important;
+}
+
+body.dark-theme .navbar .btn {
+  background: rgba(0, 122, 255, 0.2);
+}
+
+body.dark-theme .navbar .btn:hover {
+  background: rgba(0, 122, 255, 0.3);
+}
+
+/* 页面标题 */
+body.dark-theme .page-title {
+  background: linear-gradient(135deg, #FFFFFF 0%, #EBEBF5 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+body.dark-theme .page-subtitle {
+  color: var(--text-secondary);
+}
+
+/* 标签页 */
+body.dark-theme .nav-tabs {
+  background: rgba(44, 44, 46, 0.7);
+}
+
+body.dark-theme .nav-tabs .nav-link {
+  color: var(--text-secondary);
+}
+
+body.dark-theme .nav-tabs .nav-link:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+body.dark-theme .nav-tabs .nav-link.active {
+  background: rgba(58, 58, 60, 0.95);
+  color: var(--text);
+}
+
+/* 统计概览 */
+body.dark-theme .stats-overview {
+  background: rgba(28, 28, 30, 0.75);
+  border: 0.5px solid rgba(255, 255, 255, 0.1);
+}
+
+body.dark-theme .stat-item:not(:last-child)::after {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+body.dark-theme .stat-value {
+  color: var(--text);
+}
+
+body.dark-theme .stat-label,
+body.dark-theme .stat-sublabel {
+  color: var(--text-secondary);
+}
+
+@media (max-width: 768px) {
+  body.dark-theme .stat-item:nth-child(5) {
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+  }
+}
+
+/* 卡片 */
+body.dark-theme .card {
+  background: rgba(28, 28, 30, 0.75);
+  border: 0.5px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4),
+              0 2px 8px rgba(0, 0, 0, 0.2),
+              inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+
+body.dark-theme .card-header {
+  background: rgba(44, 44, 46, 0.5);
+  border-bottom: 0.5px solid rgba(255, 255, 255, 0.1);
+  color: var(--text);
+}
+
+/* 工具栏 */
+body.dark-theme .toolbar .form-control,
+body.dark-theme .toolbar .form-select {
+  background: rgba(58, 58, 60, 0.9);
+  color: var(--text);
+}
+
+body.dark-theme .toolbar .form-control:focus,
+body.dark-theme .toolbar .form-select:focus {
+  background: rgba(58, 58, 60, 1);
+}
+
+body.dark-theme .toolbar .input-group-text {
+  background: rgba(58, 58, 60, 0.9);
+  color: rgba(235, 235, 245, 0.6);
+}
+
+/* 资产卡片 */
+body.dark-theme .asset-card {
+  background: rgba(28, 28, 30, 0.75);
+  border: 0.5px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4),
+              0 2px 8px rgba(0, 0, 0, 0.2),
+              inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+
+body.dark-theme .asset-card:hover {
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.5);
+}
+
+body.dark-theme .asset-card-header {
+  border-bottom: 0.5px solid rgba(255, 255, 255, 0.1);
+}
+
+body.dark-theme .asset-name {
+  color: var(--text);
+}
+
+body.dark-theme .info-item i {
+  color: rgba(235, 235, 245, 0.6);
+}
+
+body.dark-theme .info-item span {
+  color: var(--text);
+}
+
+body.dark-theme .asset-notes {
+  background: rgba(58, 58, 60, 0.5);
+  color: var(--text-secondary);
+}
+
+body.dark-theme .asset-actions {
+  border-top: 0.5px solid rgba(255, 255, 255, 0.1);
+}
+
+/* 按钮 */
+body.dark-theme .btn-outline-primary {
+  background: rgba(0, 122, 255, 0.2);
+}
+
+body.dark-theme .btn-outline-primary:hover {
+  background: rgba(0, 122, 255, 0.3);
+}
+
+body.dark-theme .btn-outline-secondary {
+  background: rgba(142, 142, 147, 0.2);
+  color: var(--text-secondary);
+}
+
+body.dark-theme .btn-outline-secondary:hover {
+  background: rgba(142, 142, 147, 0.3);
+}
+
+body.dark-theme .btn-outline-danger {
+  background: rgba(255, 59, 48, 0.2);
+}
+
+body.dark-theme .btn-outline-danger:hover {
+  background: rgba(255, 59, 48, 0.3);
+}
+
+/* 模态框 */
+body.dark-theme .modal-content {
+  background: rgba(28, 28, 30, 0.95);
+  box-shadow: 0 24px 48px rgba(0, 0, 0, 0.6),
+              0 8px 16px rgba(0, 0, 0, 0.3),
+              inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+
+body.dark-theme .modal-header {
+  background: rgba(44, 44, 46, 0.5);
+  border-bottom: 0.5px solid rgba(255, 255, 255, 0.1);
+  color: var(--text);
+}
+
+body.dark-theme .modal-footer {
+  background: rgba(44, 44, 46, 0.5);
+  border-top: 0.5px solid rgba(255, 255, 255, 0.1);
+}
+
+/* 表单 */
+body.dark-theme .form-label {
+  color: var(--text);
+}
+
+body.dark-theme .form-control,
+body.dark-theme .form-select,
+body.dark-theme textarea.form-control {
+  background: rgba(58, 58, 60, 0.6);
+  color: var(--text);
+}
+
+body.dark-theme .form-control:focus,
+body.dark-theme .form-select:focus,
+body.dark-theme textarea.form-control:focus {
+  background: rgba(58, 58, 60, 0.8);
+}
+
+/* 空状态 */
+body.dark-theme .empty-state {
+  color: rgba(235, 235, 245, 0.6);
+}
+
+/* 滚动条 */
+body.dark-theme ::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+body.dark-theme ::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+body.dark-theme ::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
